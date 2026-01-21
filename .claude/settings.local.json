@@ -1,30 +1,6 @@
 {
   "permissions": {
     "allow": [
-      "Bash(cat:*)",
-      "Bash(cd:*)",
-      "Bash(cp:*)",
-      "Bash(echo:*)",
-      "Bash(find:*)",
-      "Bash(git:*)",
-      "Bash(grep:*)",
-      "Bash(head:*)",
-      "Bash(less:*)",
-      "Bash(ls:*)",
-      "Bash(mkdir:*)",
-      "Bash(mv:*)",
-      "Bash(node:*)",
-      "Bash(npm:*)",
-      "Bash(npx:*)",
-      "Bash(pip:*)",
-      "Bash(pwd:*)",
-      "Bash(python:*)",
-      "Bash(python3:*)",
-      "Bash(tail:*)",
-      "Bash(touch:*)",
-      "Bash(tree:*)",
-      "Bash(which:*)",
-      "Bash(yarn:*)",
       "Read",
       "Edit",
       "Write",
@@ -34,6 +10,15 @@
       "WebSearch",
       "TodoRead",
       "TodoWrite"
+    ],
+    "deny": [
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(pip:*)",
+      "Bash(yarn:*)"
     ]
   }
 }
