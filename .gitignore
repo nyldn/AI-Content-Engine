@@ -1,0 +1,48 @@
+# Sensitive Output Directories
+# These may contain personal ideas, business strategies, and proprietary content
+
+# Creative thought partner sessions (may contain sensitive business ideas)
+creative-thoughts/session-*.md
+
+# Content drafts (may contain unpublished work)
+content-draft/*.md
+
+# Personal content ideas and outlines
+content-ideas/ideas-*.md
+
+# Tweet ideas (may contain unreleased content)
+tweet-ideas/tweets-*.md
+
+# YouTube titles (may contain unreleased content)
+youtube-title/titles-*.md
+
+# Local swipe file (may contain analyzed proprietary content)
+# Comment out the line below if you want to commit your swipe file
+# swipe-file/swipe-file.md
+
+# Digested URLs registry (contains your content sources)
+# Comment out the line below if you want to commit your sources
+# swipe-file/.digested-urls.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Backup Files
+*.bak
+*.backup
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+temp/
+tmp/
